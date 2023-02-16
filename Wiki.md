@@ -53,10 +53,10 @@ IMPORTANT: On the bottom left, select Develop, this is where you will be working
 
 ### Unit Testing:
 
-     *  Unit testing helps to guarantee the quality of your product.
-     * It focuses on examining the smallest parts of code (called units) isolating that code.
-     * The system under test cannot interact with external dependencies such as databases.
-     * During tests, such dependencies are replaced by "fake" implementations such as mocks/stubs/spies, which are collectively known as test doubles.
+  * Unit testing helps to guarantee the quality of your product.
+  * It focuses on examining the smallest parts of code (called units) isolating that code.
+  * The system under test cannot interact with external dependencies such as databases.
+  * During tests, such dependencies are replaced by "fake" implementations such as mocks/stubs/spies, which are collectively known as test doubles.
 
 
 
